@@ -1,7 +1,7 @@
 ---
 name: system-monitor-agent
 description: Use this agent for all tasks related to the System Monitor layer of Cyber Sentinel XDR. Invoke when the user needs help designing or implementing the LSTM Autoencoder for system telemetry anomaly detection, collecting CPU/memory/disk/process training data, integrating Sysmon EventID parsing, building the system_monitor_agent.py Python class, wiring the system score into the Fusion Engine, or adding the /predict/system FastAPI endpoint. Also use when the user asks about ransomware behavior detection, CPU spike anomalies, or abnormal child process chains.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

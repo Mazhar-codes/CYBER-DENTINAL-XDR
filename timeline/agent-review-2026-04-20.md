@@ -3,8 +3,8 @@ IDPS PROJECT ANALYSIS REPORT — SUBAGENT DEFINITION REVIEW
 ================================================================================
 Timestamp     : 2026-04-20 00:00:00 UTC
 Analyst       : IDPS Project Analyst Agent
-Scope         : Review of 7 Claude Code subagent definition .md files in
-                D:\Cyber Sentinal\.claude\agents\
+Scope         : Review of 7 Mazhar-codes subagent definition .md files in
+                D:\Cyber Sentinal\.mazhar-codes\agents\
 Project Phase : Active Development — Backend agents implemented, frontend
                 integration in progress
 ================================================================================
@@ -38,9 +38,9 @@ classifier, and the NetworkDetectionAgent class. No ambiguity.
 ISSUE — Feature count is wrong (line 37):
   "network_features.pkl — List of 58 selected CIC feature names"
   Actual count on disk (Backend/network_features.pkl): 63 features.
-  The CLAUDE.md states "76 CIC-IDS2017 flow features" — also wrong.
+  The MAZHAR-CODES.md states "76 CIC-IDS2017 flow features" — also wrong.
   Verified with: joblib.load('network_features.pkl') → len() == 63.
-  The agent prompt says 58; CLAUDE.md says 76; reality is 63.
+  The agent prompt says 58; MAZHAR-CODES.md says 76; reality is 63.
   This matters because the agent will give incorrect guidance when a developer
   asks about padding/zeroing missing features, or when debugging dim-mismatch
   errors.
@@ -453,7 +453,7 @@ specialist agent citing it.
 | train_model.py / train_classifier.py | Same gap — no agent owns CIC classifier retraining. |
 | config.py / environment variables | xdr-backend-orchestrator.md covers configuration, but only for backend. No agent documents end-to-end env var configuration for deployment (MODEL_DIR, SURICATA_EVE_PATH, XDR_API_KEY across endpoint agent + backend). |
 | SOAR response trigger (write side of commands collection) | backend.py currently has no code that writes new command documents to MongoDB — the SOAR response engine is not yet implemented. xdr-backend-orchestrator.md notes this ("SOAR response engine — not yet implemented") but no agent owns the task of implementing it. endpoint-agent-dev.md owns the execute side only. |
-| Zeek integration (Backend/ZEEK/) | No agent mentions Zeek. It is listed in CLAUDE.md as a deployed tool but has no agent ownership. |
+| Zeek integration (Backend/ZEEK/) | No agent mentions Zeek. It is listed in MAZHAR-CODES.md as a deployed tool but has no agent ownership. |
 | CRA admin dashboard (Backend/cyber-sentinal/) | No agent covers the legacy Create React App frontend. Minor gap since it is legacy. |
 
 ---
@@ -535,13 +535,13 @@ To maintain agent definition accuracy as the codebase evolves, track:
 ================================================================================
 END OF REPORT
 Files reviewed:
-  D:\Cyber Sentinal\.claude\agents\network-detection-agent.md
-  D:\Cyber Sentinal\.claude\agents\user-behavior-agent.md
-  D:\Cyber Sentinal\.claude\agents\fusion-engine-agent.md
-  D:\Cyber Sentinal\.claude\agents\shap-explainability-agent.md
-  D:\Cyber Sentinal\.claude\agents\endpoint-agent-dev.md
-  D:\Cyber Sentinal\.claude\agents\xdr-frontend-agent.md
-  D:\Cyber Sentinal\.claude\agents\xdr-backend-orchestrator.md
+  D:\Cyber Sentinal\.mazhar-codes\agents\network-detection-agent.md
+  D:\Cyber Sentinal\.mazhar-codes\agents\user-behavior-agent.md
+  D:\Cyber Sentinal\.mazhar-codes\agents\fusion-engine-agent.md
+  D:\Cyber Sentinal\.mazhar-codes\agents\shap-explainability-agent.md
+  D:\Cyber Sentinal\.mazhar-codes\agents\endpoint-agent-dev.md
+  D:\Cyber Sentinal\.mazhar-codes\agents\xdr-frontend-agent.md
+  D:\Cyber Sentinal\.mazhar-codes\agents\xdr-backend-orchestrator.md
 Cross-checked against:
   D:\Cyber Sentinal\Backend\agents\network_detection_agent.py
   D:\Cyber Sentinal\Backend\agents\user_behavior_agent.py

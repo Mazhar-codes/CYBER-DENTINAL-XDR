@@ -5,7 +5,7 @@ Timestamp     : 2026-04-25 14:47:24 UTC
 Analyst       : IDPS Project Analyst Agent
 Scope         : Fusion Engine Redesign — Pre/Post Analysis
                 Files reviewed: fusion_engine_agent.py, backend.py, shap_agent.py,
-                OverviewView.tsx, config.py; cross-referenced CLAUDE.md and all
+                OverviewView.tsx, config.py; cross-referenced MAZHAR-CODES.md and all
                 prior timeline reports.
 Project Phase : Integration & Hardening (post-implementation, ~82% complete baseline)
 ================================================================================
@@ -501,7 +501,7 @@ EventBuffer ingests Gate 1 status as a feature, it will receive a false
 ## SECTION 7: UPDATED COMPLETENESS TABLE
 
 Based on this analysis, the revised layer-by-layer table replacing the version
-in CLAUDE.md (as of 2026-04-25, post-redesign planning):
+in MAZHAR-CODES.md (as of 2026-04-25, post-redesign planning):
 
 | Layer | Pre-Redesign % | Post-Redesign Target % | Blocking Items |
 |-------|---------------|----------------------|----------------|
@@ -517,8 +517,8 @@ in CLAUDE.md (as of 2026-04-25, post-redesign planning):
 | Frontend / SOC Dashboard | 85% | 92% | OverviewView gauge fix + CorrelationView |
 | **Overall** | **~82%** | **~88%** | See roadmap above |
 
-Note: The Fusion Engine layer is rated 65% pre-redesign (not 100% as in CLAUDE.md)
-because the CLAUDE.md rating reflected only the weighted scoring pipeline being
+Note: The Fusion Engine layer is rated 65% pre-redesign (not 100% as in MAZHAR-CODES.md)
+because the MAZHAR-CODES.md rating reflected only the weighted scoring pipeline being
 complete. When scored against full IDPS fusion requirements (temporal correlation,
 MITRE mapping, structured output schema, multi-domain pattern detection), the
 current implementation covers approximately 65% of the required functionality.
@@ -531,7 +531,7 @@ Files analyzed:
   D:\Cyber Sentinal\Backend\agents\shap_agent.py
   D:\Cyber Sentinal\Cyber Sentinal XDR Frontend\src\components\views\OverviewView.tsx
   D:\Cyber Sentinal\Backend\config.py
-  D:\Cyber Sentinal\.claude\agent-memory\idps-project-analyst\project_cyber_sentinel_xdr.md
+  D:\Cyber Sentinal\.mazhar-codes\agent-memory\idps-project-analyst\project_cyber_sentinel_xdr.md
 Next Analysis Recommended: After fusion_engine.py implementation is complete
   and wired into backend.py — trigger a focused integration review of EventBuffer
   TTL alignment, ingest_event() concurrency safety, and soc_alert frontend routing.

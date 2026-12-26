@@ -77,7 +77,7 @@ None that prevent demo use. The following are known and documented.
 
 | Description | Impact | CVE/CWE Reference | Remediation |
 |-------------|--------|-------------------|-------------|
-| JWT tokens stored in localStorage | XSS attack can extract access and refresh tokens, giving full authenticated API access to attacker | CWE-922 (Insecure Storage), OWASP A02:2021 | Migrate to httpOnly SameSite=Strict cookies + CSRF tokens. Flagged as known dev-only limitation in CLAUDE.md. |
+| JWT tokens stored in localStorage | XSS attack can extract access and refresh tokens, giving full authenticated API access to attacker | CWE-922 (Insecure Storage), OWASP A02:2021 | Migrate to httpOnly SameSite=Strict cookies + CSRF tokens. Flagged as known dev-only limitation in MAZHAR-CODES.md. |
 | In-memory sliding-window rate limiter resets on server restart | After restart, IP-based brute-force counters are zeroed — attacker can restart-then-retry to bypass lockout | CWE-307 | Replace with MongoDB-backed or Redis-backed rate limiter for production. |
 | No TLS on endpoint agent HTTP communication | API key transmitted in plaintext over HTTP between endpoint agent and backend | CWE-319 | Configure uvicorn with SSL cert + update endpoint agent to verify server cert. |
 | X-Forwarded-For trusted blindly | `_get_client_ip()` in backend.py reads X-Forwarded-For without checking trusted proxy — attacker can spoof source IP to bypass IP-based rate limiting | CWE-290 | Add `TRUSTED_PROXY_IPS` config; only accept X-Forwarded-For from known proxies. |
@@ -88,7 +88,7 @@ None that prevent demo use. The following are known and documented.
 |-------------|--------|-------------------|-------------|
 | `_ENDPOINT_VALID_ACTIONS` missing `unisolate_host` (also in Code Quality above) | SOAR unisolation command silently fails — host remains isolated after remediation | Logic error | Add to frozenset. |
 | Heartbleed advisory actions (`patch_openssl`, `rotate_certificates`, `check_exposed_secrets`) not in `_ADVISORY_ACTIONS` | These actions are forwarded to endpoint agent, which rejects them with HTTP 400; response execute call partially fails | Logic error | Add three action names to `_ADVISORY_ACTIONS` frozenset. |
-| PDF `admin_name` previously could be set by caller — fixed per CLAUDE.md | Impersonation in audit trail | Fixed — JWT-derived server-side | No action needed. |
+| PDF `admin_name` previously could be set by caller — fixed per MAZHAR-CODES.md | Impersonation in audit trail | Fixed — JWT-derived server-side | No action needed. |
 | scan_allowed_roots in config.py allows scanning `D:\Cyber Sentinal` directory | Risk of scanning own model artifacts | Low — internal tool | Narrow to production data dirs in production deployment. |
 | OCEAN personality features hardcoded to 0.0 in xdr_runtime.py | User behavior model missing 5 of 19 features — reduced detection accuracy for insider threats | Design gap | No code fix possible without HR/profile data feed. |
 

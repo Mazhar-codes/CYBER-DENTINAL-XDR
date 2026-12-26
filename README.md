@@ -9,7 +9,7 @@ dashboard.
 This document is the entry point for anyone pulling this repository fresh: what's in it,
 how the pieces fit together, how to install and run every component, and where things live
 on disk. For AI-assisted development conventions (which subagent owns which file, coding
-rules), see [`CLAUDE.md`](CLAUDE.md) instead — this README is for humans standing the system up.
+rules), see [`MAZHAR-CODES.md`](MAZHAR-CODES.md) instead — this README is for humans standing the system up.
 
 ---
 
@@ -95,7 +95,7 @@ you intend to *retrain* a model (see [ML model training](#ml-model-training-opti
 ```
 Cyber Sentinal XDR/                      ← repo root (this file lives here)
 ├── README.md                            ← you are here
-├── CLAUDE.md                            ← AI-assistant dev conventions, full change history
+├── MAZHAR-CODES.md                            ← AI-assistant dev conventions, full change history
 ├── .env.example                         ← copy to .env and fill in (see below)
 ├── .gitignore
 │
@@ -371,7 +371,7 @@ python train_user_model.py
 ```
 
 Model performance figures achieved on the original training runs (real held-out test splits,
-not simulated) are documented in `CLAUDE.md` under "Verified Model-Wiring Gaps".
+not simulated) are documented in `MAZHAR-CODES.md` under "Verified Model-Wiring Gaps".
 
 ## API reference
 
@@ -398,7 +398,7 @@ All protected endpoints accept either the `X-API-Key` header (for agents/scripts
 | `GET /health` | none | Subsystem status (Mongo, models loaded, Suricata/Sysmon/Winlogbeat) |
 | `POST /auth/register`, `/auth/login`, `/auth/verify-2fa-login`, `/auth/refresh`, `/auth/logout` | — | Dashboard auth |
 
-This is the practical subset; `CLAUDE.md` has the exhaustive endpoint table including every
+This is the practical subset; `MAZHAR-CODES.md` has the exhaustive endpoint table including every
 auth/recovery/RBAC endpoint.
 
 ## MongoDB collections
@@ -417,7 +417,7 @@ auth/recovery/RBAC endpoint.
 | `security_events` | 5,000 | 401/403 and suspicious-login events |
 | `shap_explanations`, `case_notes` | — | Explainability + analyst notes |
 
-Full list (27 collections) is in `CLAUDE.md`.
+Full list (27 collections) is in `MAZHAR-CODES.md`.
 
 ## Socket.IO events
 
@@ -425,7 +425,7 @@ Backend → frontend, real-time: `network_anomaly`, `user_anomaly`, `system_anom
 `sysmon_alert`, `malware_alert`, `fusion_alert`, `endpoint_update`, `endpoint_alert`,
 `endpoint_offline`, `command_queued`, `command_result`, `response_required`,
 `response_plan_ready`, `response_executed`, `report_generated`, `audit_event`,
-`auto_response_completed`. Full event contract and payload shapes: `CLAUDE.md` and
+`auto_response_completed`. Full event contract and payload shapes: `MAZHAR-CODES.md` and
 `Cyber Sentinal XDR Frontend/src/types/network.ts`.
 
 ## Testing & diagnostics
@@ -456,13 +456,13 @@ non-simulated performance evaluation against each model's own held-out test spli
   your actual adapter name exactly (`Get-NetAdapter | Select Name` to check).
 - **System model score is always 1.0** — known sklearn scaler version mismatch on the LSTM
   path; low-impact since `detector.pkl` (DETECTOR1) is the primary system-detection path. See
-  "Still Outstanding" in `CLAUDE.md` for the fix.
+  "Still Outstanding" in `MAZHAR-CODES.md` for the fix.
 
 ## Known limitations
 
 Full, current status per layer (network/user/system/malware/fusion/SHAP/SOAR/frontend/auth)
 and the complete "what's resolved vs. still outstanding" history is maintained in
-[`CLAUDE.md`](CLAUDE.md) under **Implementation Status** and **Known In-Progress Issues** —
+[`MAZHAR-CODES.md`](MAZHAR-CODES.md) under **Implementation Status** and **Known In-Progress Issues** —
 that file is kept up to date after every significant change and is the authoritative source,
 not this README.
 

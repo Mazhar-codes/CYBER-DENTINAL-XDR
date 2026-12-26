@@ -454,7 +454,7 @@ None at CRITICAL level in this session's changes.
 
 ## SECTION 7: OUTSTANDING ITEMS — COMPLETE REGISTRY
 
-### From CLAUDE.md (System-Wide Operational Gaps)
+### From MAZHAR-CODES.md (System-Wide Operational Gaps)
 
 | Item | Status | Priority |
 |------|--------|----------|
@@ -498,7 +498,7 @@ None at CRITICAL level in this session's changes.
 | Architecture Completeness | 8.0/10 | All target layers implemented; sysmon channel conflict partially resolved; Winlogbeat config still the single largest operational gap |
 | Operational Readiness | 7.5/10 | Self-calibration prevents false CRITICALs; log auto-discovery adds resilience; user behavior layer effectively blind without Winlogbeat fix |
 | Test Coverage | 5.0/10 | No automated regression tests; manual test scripts exist but no CI |
-| Documentation | 8.5/10 | CLAUDE.md comprehensive; COMMANDS.md covers CLI operations; inline code comments are above average |
+| Documentation | 8.5/10 | MAZHAR-CODES.md comprehensive; COMMANDS.md covers CLI operations; inline code comments are above average |
 
 ================================================================================
 END OF REPORT

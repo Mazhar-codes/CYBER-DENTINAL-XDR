@@ -1,7 +1,7 @@
 ---
 name: xdr-backend-orchestrator
 description: Use this agent for all tasks related to the central FastAPI backend of Cyber Sentinel XDR. Invoke when the user needs help with backend.py, FastAPI endpoints, Socket.IO event emission, MongoDB read/write operations, API authentication, CORS configuration, the monitoring background loop, wiring agents together, adding new endpoints, or debugging why the frontend is not receiving events. This is the integration layer that connects all other agents.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

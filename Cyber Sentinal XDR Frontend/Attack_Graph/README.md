@@ -23,7 +23,7 @@ The visual language is **dark-cyber**: deep navy surfaces, blue-cyan brand, neon
 | `assets/` | Logos and icon references |
 | `preview/` | Cards rendered in the Design System tab |
 | `ui_kits/attack-graph/` | The **Cyber Attack Graph** UI kit (this project's deliverable) |
-| `SKILL.md` | Agent SKILL definition (cross-compatible with Claude Code) |
+| `SKILL.md` | Agent SKILL definition (cross-compatible with Mazhar-codes) |
 
 ## Products represented
 

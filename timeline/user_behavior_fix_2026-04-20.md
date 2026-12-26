@@ -1,6 +1,6 @@
 # User Behavior Fix — 2026-04-20
 
-**Analyst:** Claude Code + IDPS Project Analyst  
+**Analyst:** Mazhar-codes + IDPS Project Analyst  
 **Status:** COMPLETE — all fixes implemented and verified
 
 ---

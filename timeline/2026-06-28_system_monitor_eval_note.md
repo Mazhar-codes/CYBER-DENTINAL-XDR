@@ -2,7 +2,7 @@
 EVALUATION NOTE — SYSTEM MONITOR DETECTOR1 PERFORMANCE METRICS
 ================================================================================
 Date          : 2026-06-28
-Author        : System Monitor Agent (claude-sonnet-4-6)
+Author        : System Monitor Agent (mazhar-codes-model)
 Scope         : DETECTOR1 (TF-IDF + IsolationForest + XGBoost) validation
                 methodology, class imbalance analysis, corrected metric
                 reporting with confidence intervals
@@ -99,7 +99,7 @@ from training. Therefore:
   - Their recall is 0 by construction. This is not a model quality failure;
     it is a scope limitation of the FNAME_RE pattern and dataset structure.
 
-The CLAUDE.md reference to "two attack types in the validation split that
+The MAZHAR-CODES.md reference to "two attack types in the validation split that
 were never in DETECTOR1's training label set" refers to these two classes.
 
 Operational note: OS_Print_Spool corresponds to the Windows Print Spooler
@@ -212,6 +212,6 @@ Files modified by this evaluation:
     — Added _hanley_mcneil_ci() and _wilson_ci_width() helpers
     — Enhanced evaluation block: CI on AUC-ROC, PR-AUC, imbalance warnings,
       unseen-type detection, excluded-file count
-  D:\Cyber Sentinal\CLAUDE.md
+  D:\Cyber Sentinal\MAZHAR-CODES.md
     — ROC-AUC 0.7344 entry annotated with CI, n0=17, and excluded type names
 ================================================================================

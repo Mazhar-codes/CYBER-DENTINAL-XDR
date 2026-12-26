@@ -276,7 +276,7 @@ remain lit indefinitely after the first auto-plan arrives.
    against a non-empty string pattern before calling generate_response_plan.
 
 9. **Add "Heartbeat" attack type to response_engine.py**
-   The network classifier outputs Heartbleed as an attack class (per CLAUDE.md
+   The network classifier outputs Heartbleed as an attack class (per MAZHAR-CODES.md
    AI Models table); add a heartbleed/heartbeat keyword mapping to T1499 or T1190.
 
 ### Medium-term (6-12 weeks) — Architecture Enhancements

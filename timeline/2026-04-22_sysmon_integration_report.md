@@ -363,7 +363,7 @@ given their high specificity.
 
 ---
 
-## APPENDIX: SYSTEM-WIDE OUTSTANDING ITEMS (from CLAUDE.md)
+## APPENDIX: SYSTEM-WIDE OUTSTANDING ITEMS (from MAZHAR-CODES.md)
 
 The following pre-existing items remain unresolved and are unchanged by today's
 Sysmon integration:

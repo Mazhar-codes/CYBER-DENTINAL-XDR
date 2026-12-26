@@ -1,7 +1,7 @@
 ---
 name: ml-training-agent
 description: Use this agent for all tasks related to ML model training in Cyber Sentinel XDR. Invoke when the user needs help with collect_baseline.py, train_model.py, train_classifier.py, train_personal_model.py, retraining models on new data, understanding the CIC-IDS2017 dataset, tuning model hyperparameters, evaluating model performance, fixing the 35 zeroed CIC features, or managing the model artifact files (.pkl). Also use when setting up the full training pipeline from scratch on a new machine.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 
@@ -93,5 +93,5 @@ Fix this before running in any non-dev environment.
 1. Always train in order — personal baseline first, then CIC pipeline
 2. Never mix scalers between models — verify which scaler each model was trained with
 3. When retraining, back up existing .pkl files before overwriting
-4. The 63-feature count in `network_features.pkl` is the ground truth — do not rely on CLAUDE.md or agent docs for feature counts
+4. The 63-feature count in `network_features.pkl` is the ground truth — do not rely on MAZHAR-CODES.md or agent docs for feature counts
 5. If adding new features to the pipeline, update `collect_baseline.py`, retrain both train_model.py and train_classifier.py, and update `_flows_to_features()` in `network_detection_agent.py`

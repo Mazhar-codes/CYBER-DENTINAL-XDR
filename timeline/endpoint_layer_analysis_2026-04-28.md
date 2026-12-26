@@ -300,7 +300,7 @@ EndpointDetailView
   a `pywin32 servicemanager` wrapper for production persistence.
 - **mTLS agent-backend channel**: Add TLS certificate pinning between
   `endpoint_agent/sender.py` and the backend to close the plaintext API key
-  exposure (known outstanding issue per CLAUDE.md).
+  exposure (known outstanding issue per MAZHAR-CODES.md).
 
 ================================================================================
 

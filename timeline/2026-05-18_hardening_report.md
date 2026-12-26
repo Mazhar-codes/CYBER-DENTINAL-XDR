@@ -117,7 +117,7 @@ and must be resolved by the operator before any deployment outside a trusted LAN
 
 ## SECTION 4: REMAINING LIMITATIONS
 
-The following items are carried forward from CLAUDE.md "Still Outstanding" and
+The following items are carried forward from MAZHAR-CODES.md "Still Outstanding" and
 confirmed unresolved as of 2026-05-18. None require code changes — all are
 environmental configuration or operational decisions.
 

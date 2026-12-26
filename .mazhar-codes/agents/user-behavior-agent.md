@@ -1,7 +1,7 @@
 ---
 name: user-behavior-agent
 description: Use this agent for all tasks related to the User Behavior Analysis layer of Cyber Sentinel XDR. Invoke when the user needs help with xdr_runtime.py, the One-Class SVM user model, Windows event log feature extraction, Winlogbeat ndjson parsing, user anomaly scoring, the CERT Insider Threat dataset, OCEAN personality features, or the UserBehaviorAgent Python class. Also use when debugging why specific user behaviors are not flagged, or when tuning the anomaly threshold.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

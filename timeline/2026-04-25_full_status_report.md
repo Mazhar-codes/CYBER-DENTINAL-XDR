@@ -371,7 +371,7 @@ gap is `system_model.pt` and `system_scaler.pkl` needing retraining.
    `mongo_uri: str = _env("MONGO_URI", "mongodb://localhost:27017")`
 3. Create `.env` at project root with the real Atlas URI; add `.env` to
    `.gitignore`.
-4. Document in CLAUDE.md that `MONGO_URI` must be set in `.env`.
+4. Document in MAZHAR-CODES.md that `MONGO_URI` must be set in `.env`.
 
 **P0-2 — Fix sklearn version mismatch and retrain system model**
 1. Activate the Backend venv.
@@ -390,7 +390,7 @@ gap is `system_model.pt` and `system_scaler.pkl` needing retraining.
 1. In `backend.py`, add `dependencies=[Depends(_require_key)]` to:
    - `@app.post("/system/analyze")`
    - `@app.get("/sysmon/status")`
-2. Update `CLAUDE.md` FastAPI endpoint table to reflect auth requirements.
+2. Update `MAZHAR-CODES.md` FastAPI endpoint table to reflect auth requirements.
 
 **P0-5 — Remove print() from sysmon_winevent_reader.py**
 1. In `sysmon_winevent_reader.py` line 251, replace:
@@ -483,7 +483,7 @@ gradient descent step on the fusion weights after each confirmed true positive,
 with weight decay to prevent overfitting to recent attacks.
 
 **P3-2 — Implement network flow micro-fragmentation grouping**
-The CLAUDE.md known issue lists "flow micro-fragmentation" as outstanding.
+The MAZHAR-CODES.md known issue lists "flow micro-fragmentation" as outstanding.
 Implement a flow aggregator in `network_detection_agent.py` that groups Suricata
 flows by (src_ip, dst_ip, dst_port, proto, 60s bucket) before CIC feature
 extraction, preventing artificially low byte/packet counts from fragmenting flows.
@@ -496,7 +496,7 @@ extraction, preventing artificially low byte/packet counts from fragmenting flow
 
 **P3-4 — Threat intelligence enrichment**
 - Integrate VirusTotal API for file hash lookups in `malware_analysis_agent`.
-  Already referenced in CLAUDE.md as a planned feature.
+  Already referenced in MAZHAR-CODES.md as a planned feature.
 - Integrate AbuseIPDB or OTX for IP reputation checks in `rule_detector.py`.
 
 ================================================================================

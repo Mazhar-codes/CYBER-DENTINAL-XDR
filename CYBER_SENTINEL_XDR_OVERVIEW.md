@@ -977,7 +977,7 @@ SHAP gating is enforced at the component level in `ResponseModal.tsx` and `NodeD
 - **scikit-learn** — IsolationForest (personal baseline), RandomForest (CIC classifier), One-Class SVM (user behavior), StandardScaler
 - **PyTorch** — LSTM Autoencoder for system telemetry anomaly detection
 - **LightGBM** — EMBER 2018 malware classifier (streaming training)
-- **XGBoost** — Available in stack (referenced in CLAUDE.md AI models summary)
+- **XGBoost** — Available in stack (referenced in MAZHAR-CODES.md AI models summary)
 - **SHAP** — `shap.TreeExplainer` for RandomForest + LightGBM; reconstruction-error decomposition for LSTM
 
 ### Security
@@ -1421,4 +1421,4 @@ python endpoint_agent/check_payload.py
 
 *Document generated: 2026-06-03*  
 *Project status: ~99.8% production-ready*  
-*See `D:\Cyber Sentinal\CLAUDE.md` for the canonical implementation reference.*
+*See `D:\Cyber Sentinal\MAZHAR-CODES.md` for the canonical implementation reference.*

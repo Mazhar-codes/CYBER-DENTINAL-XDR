@@ -1,7 +1,7 @@
 ---
 name: endpoint-agent-dev
 description: Use this agent for all tasks related to the Endpoint Telemetry Agent in Cyber Sentinel XDR. Invoke when the user needs help with endpoint_agent.py, telemetry collection via psutil, the /ingest and /commands API endpoints, SOAR action execution (isolate_host, block_ip, kill_process), Windows Firewall rule management via netsh, multi-host deployment, or debugging why an endpoint is not sending data or not executing commands.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

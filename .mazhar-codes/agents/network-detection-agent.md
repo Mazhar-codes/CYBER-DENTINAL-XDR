@@ -1,7 +1,7 @@
 ---
 name: network-detection-agent
 description: Use this agent for all tasks related to the Network Detection layer of Cyber Sentinel XDR. Invoke when the user needs help with rule_detector.py, hybrid_detector.py, Suricata eve.json parsing, CIC-IDS2017 feature engineering, the personal IsolationForest baseline, the RandomForest CIC classifier, flow feature extraction, or the NetworkDetectionAgent Python class. Also use when debugging why a specific attack type is not being detected, when tuning detection thresholds, or when adding new detection rules.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

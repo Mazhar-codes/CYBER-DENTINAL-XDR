@@ -1,7 +1,7 @@
 ---
 name: shap-explainability-agent
 description: Use this agent for all tasks related to SHAP explainability in Cyber Sentinel XDR. Invoke when the user needs help with the SHAPAgent Python class, generating explanations for network model predictions, the /shap API endpoint, displaying SHAP reasons in the frontend AlertsTable, debugging why explanations are missing or incorrect, or improving the human-readable reason strings. Also use when adding SHAP support for the user behavior model.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

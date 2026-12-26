@@ -1,6 +1,6 @@
-# CLAUDE.md
+# MAZHAR-CODES.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to Mazhar-codes (github.com/Mazhar-codes) when working with code in this repository.
 
 ## Project Overview
 
@@ -404,7 +404,7 @@ Suricata HOME_NET: `192.168.0.0/16`, `10.0.0.0/8`, `172.16.0.0/12`
 
 ## Agent Dispatch Protocol
 
-This project uses specialized Claude subagents for every domain. **Before writing, editing, or explaining any code, invoke the matching agent below.** Do not implement directly — delegate to the agent and relay its output.
+This project uses specialized Mazhar-codes subagents for every domain. **Before writing, editing, or explaining any code, invoke the matching agent below.** Do not implement directly — delegate to the agent and relay its output.
 
 ### Domain → Agent Routing Table
 
@@ -429,7 +429,7 @@ Use the `Agent` tool with the agent's filename (without `.md`) as the subagent n
 2. Relevant file paths
 3. Any constraints or context the agent needs
 
-Agents live in `.claude/agents/`. The `idps-project-analyst` is a built-in environment agent invoked via `subagent_type: "idps-project-analyst"`.
+Agents live in `.mazhar-codes/agents/`. The `idps-project-analyst` is a built-in environment agent invoked via `subagent_type: "idps-project-analyst"`.
 
 ### Rules
 

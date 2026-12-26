@@ -1,7 +1,7 @@
 ---
 name: xdr-frontend-agent
 description: Use this agent for all tasks related to the React SOC Dashboard frontend of Cyber Sentinel XDR. Invoke when the user needs help with NetworkDashboard.tsx, AlertsTable.tsx, NetworkMap.tsx, NetworkCard.tsx, the NetworkAnomaly TypeScript interface, Socket.IO event subscriptions in api.ts, real-time data display, adding SHAP explanation panels, adding user behavior visualization, fixing the duplicate event name bug, or any frontend UI/UX improvements.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 

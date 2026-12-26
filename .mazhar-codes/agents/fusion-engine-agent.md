@@ -1,7 +1,7 @@
 ---
 name: fusion-engine-agent
 description: Use this agent for all tasks related to the Fusion Engine of Cyber Sentinel XDR. Invoke when the user needs help with threat score calculation, model weight tuning, severity thresholds, the FusionEngineAgent Python class, the /fusion API endpoint, or combining outputs from multiple detection models into a single unified threat score. Also use when the user wants to add a new model's score into the fusion, adjust HIGH/CRITICAL thresholds, or understand why a specific alert did or did not trigger a response.
-model: claude-sonnet-4-6
+model: mazhar-codes-model
 tools: Read, Edit, Write, Bash, Glob, Grep
 ---
 
